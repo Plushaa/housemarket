@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "as_of": "2026-11-06",
+  "subject": {
+    "city": "Батайск",
+    "submarket": "Условный микрорайон",
+    "address": "Батайск / демонстрационный объект",
+    "area_m2": 120,
+    "land_sotka": 4,
+    "segment": "готовый жилой дом с участком",
+    "rights": "целый дом и участок",
+    "condition": "жилое",
+    "material": "кирпич",
+    "gas": "подключен",
+    "water": "центральная",
+    "sewer": "септик",
+    "unknown_critical": [],
+    "provenance": {
+      "all": "Вымышленные данные для проверки шаблона"
+    }
+  },
+  "collection": {
+    "sources": {
+      "avito": {
+        "status": "complete",
+        "observed_at": "2026-11-06T12:00:00+03:00",
+        "cards_read": 2,
+        "query_urls": [
+          "https://example.invalid/search"
+        ],
+        "scope": "Демонстрация; живой поиск не выполнялся"
+      },
+      "cian": {
+        "status": "complete",
+        "observed_at": "2026-11-06T12:00:00+03:00",
+        "cards_read": 3,
+        "query_urls": [
+          "https://example.invalid/search"
+        ],
+        "scope": "Демонстрация; живой поиск не выполнялся"
+      }
+    }
+  },
+  "comparables": [
+    {
+      "city": "Батайск",
+      "submarket": "Условный микрорайон",
+      "area_m2": 110,
+      "land_sotka": 5,
+      "segment": "готовый жилой дом с участком",
+      "rights": "целый дом и участок",
+      "condition": "лучше",
+      "material": "кирпич",
+      "gas": "подключен",
+      "water": "центральная",
+      "sewer": "септик",
+      "id": "A",
+      "source": "cian",
+      "url": "https://example.invalid/A",
+      "price_ask_rub": 10000000,
+      "observed_at": "2026-11-06",
+      "title": "Условный дом A · 110 м² · 5 сот.",
+      "review": {
+        "decision": "core",
+        "rationale": "Вымышленный аналог для проверки вычислений и макета. Не получен с площадки.",
+        "differences": [
+          "area_m2",
+          "land_sotka",
+          "condition"
+        ],
+        "equivalence_evidence": {}
+      }
+    },
+    {
+      "city": "Батайск",
+      "submarket": "Условный микрорайон",
+      "area_m2": 115,
+      "land_sotka": 3.5,
+      "segment": "готовый жилой дом с участком",
+      "rights": "целый дом и участок",
+      "condition": "жилое",
+      "material": "кирпич",
+      "gas": "подключен",
+      "water": "центральная",
+      "sewer": "септик",
+      "id": "B",
+      "source": "avito",
+      "url": "https://example.invalid/B",
+      "price_ask_rub": 9300000,
+      "observed_at": "2026-11-06",
+      "title": "Условный дом B · 115 м² · 3.5 сот.",
+      "review": {
+        "decision": "core",
+        "rationale": "Вымышленный аналог для проверки вычислений и макета. Не получен с площадки.",
+        "differences": [
+          "area_m2",
+          "land_sotka"
+        ],
+        "equivalence_evidence": {}
+      }
+    },
+    {
+      "city": "Батайск",
+      "submarket": "Условный микрорайон",
+      "area_m2": 120,
+      "land_sotka": 3.8,
+      "segment": "готовый жилой дом с участком",
+      "rights": "целый дом и участок",
+      "condition": "лучше",
+      "material": "кирпич",
+      "gas": "подключен",
+      "water": "центральная",
+      "sewer": "септик",
+      "id": "C",
+      "source": "cian",
+      "url": "https://example.invalid/C",
+      "price_ask_rub": 10200000,
+      "observed_at": "2026-11-06",
+      "title": "Условный дом C · 120 м² · 3.8 сот.",
+      "review": {
+        "decision": "core",
+        "rationale": "Вымышленный аналог для проверки вычислений и макета. Не получен с площадки.",
+        "differences": [
+          "condition",
+          "land_sotka"
+        ],
+        "equivalence_evidence": {}
+      }
+    },
+    {
+      "city": "Батайск",
+      "submarket": "Условный микрорайон",
+      "area_m2": 120,
+      "land_sotka": 4,
+      "segment": "готовый жилой дом с участком",
+      "rights": "целый дом и участок",
+      "condition": "жилое",
+      "material": "кирпич",
+      "gas": "подключен",
+      "water": "центральная",
+      "sewer": "септик",
+      "id": "D",
+      "source": "avito",
+      "url": "https://example.invalid/D",
+      "price_ask_rub": 9700000,
+      "observed_at": "2026-11-06",
+      "title": "Условный дом D · 120 м² · 4 сот.",
+      "review": {
+        "decision": "core",
+        "rationale": "Вымышленный аналог для проверки вычислений и макета. Не получен с площадки.",
+        "differences": [],
+        "equivalence_evidence": {}
+      }
+    },
+    {
+      "city": "Батайск",
+      "submarket": "Условный микрорайон",
+      "area_m2": 120,
+      "land_sotka": 4,
+      "segment": "готовый жилой дом с участком",
+      "rights": "целый дом и участок",
+      "condition": "жилое",
+      "material": "кирпич",
+      "gas": "подключен",
+      "water": "центральная",
+      "sewer": "септик",
+      "id": "E",
+      "source": "cian",
+      "url": "https://example.invalid/E",
+      "price_ask_rub": 9600000,
+      "observed_at": "2026-11-06",
+      "title": "Условный дом E · 120 м² · 4 сот.",
+      "review": {
+        "decision": "core",
+        "rationale": "Вымышленный аналог для проверки вычислений и макета. Не получен с площадки.",
+        "differences": [],
+        "equivalence_evidence": {}
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "DEMO",
+      "kind": "illustrative",
+      "summary": "Все суммы и поправки в этом PDF вымышлены. Служат только проверке программы и оформления.",
+      "sources": [
+        "A",
+        "B",
+        "C"
+      ],
+      "status": "scenario"
+    }
+  ],
+  "adjustments": [
+    {
+      "comparable_id": "A",
+      "factor": "area_m2",
+      "overlap_group": "area_m2",
+      "unit": "rub",
+      "low": 150000,
+      "value": 200000,
+      "high": 250000,
+      "evidence_ids": [
+        "DEMO"
+      ]
+    },
+    {
+      "comparable_id": "A",
+      "factor": "land_sotka",
+      "overlap_group": "land_sotka",
+      "unit": "rub",
+      "low": -350000,
+      "value": -300000,
+      "high": -250000,
+      "evidence_ids": [
+        "DEMO"
+      ]
+    },
+    {
+      "comparable_id": "A",
+      "factor": "condition",
+      "overlap_group": "condition",
+      "unit": "rub",
+      "low": -450000,
+      "value": -400000,
+      "high": -350000,
+      "evidence_ids": [
+        "DEMO"
+      ]
+    },
+    {
+      "comparable_id": "B",
+      "factor": "area_m2",
+      "overlap_group": "area_m2",
+      "unit": "rub",
+      "low": 50000,
+      "value": 100000,
+      "high": 150000,
+      "evidence_ids": [
+        "DEMO"
+      ]
+    },
+    {
+      "comparable_id": "B",
+      "factor": "land_sotka",
+      "overlap_group": "land_sotka",
+      "unit": "rub",
+      "low": 150000,
+      "value": 200000,
+      "high": 250000,
+      "evidence_ids": [
+        "DEMO"
+      ]
+    },
+    {
+      "comparable_id": "C",
+      "factor": "condition",
+      "overlap_group": "condition",
+      "unit": "rub",
+      "low": -650000,
+      "value": -600000,
+      "high": -550000,
+      "evidence_ids": [
+        "DEMO"
+      ]
+    },
+    {
+      "comparable_id": "C",
+      "factor": "land_sotka",
+      "overlap_group": "land_sotka",
+      "unit": "rub",
+      "low": 50000,
+      "value": 100000,
+      "high": 150000,
+      "evidence_ids": [
+        "DEMO"
+      ]
+    }
+  ],
+  "negotiation": [
+    {
+      "label": "Без снижения",
+      "discount": 0,
+      "basis": "scenario"
+    },
+    {
+      "label": "Иллюстрация торга 3%",
+      "discount": 0.03,
+      "basis": "scenario"
+    },
+    {
+      "label": "Иллюстрация торга 5%",
+      "discount": 0.05,
+      "basis": "scenario"
+    }
+  ],
+  "recommendation": {
+    "asking_price_rub": 9700000,
+    "rationale": "Условная цена размещения для демонстрации. Для настоящего дома не применима.",
+    "comparable_ids": [
+      "D",
+      "E"
+    ],
+    "review_triggers": [
+      "Изменились предложения ближайших конкурентов.",
+      "Получены реальные предложения покупателей или новые сведения о доме."
+    ]
+  }
+}

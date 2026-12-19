@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "input_sha256": "4f83a3f2a117bfbe22a996ead9005c82649f8f1f5df07ae2122d3a7ff10ccfc4",
+  "as_of": "2026-11-06",
+  "status": "demo",
+  "offer_center_rub": 9600000,
+  "offer_spread_rub": [
+    9500000,
+    9700000
+  ],
+  "adjustment_scenario_rub": [
+    9600000,
+    9700000
+  ],
+  "envelope_rub": [
+    9350000,
+    9800000
+  ],
+  "core_count": 5,
+  "audit": [
+    {
+      "id": "A",
+      "source": "cian",
+      "url": "https://example.invalid/A",
+      "price_ask_rub": 10000000,
+      "low_rub": 9350000,
+      "adjusted_rub": 9500000,
+      "high_rub": 9650000,
+      "gross_adjustment_ratio": 0.09,
+      "adjustments": [
+        {
+          "factor": "area_m2",
+          "low_rub": 150000,
+          "value_rub": 200000,
+          "high_rub": 250000,
+          "evidence_ids": [
+            "DEMO"
+          ],
+          "supported": false
+        },
+        {
+          "factor": "land_sotka",
+          "low_rub": -350000,
+          "value_rub": -300000,
+          "high_rub": -250000,
+          "evidence_ids": [
+            "DEMO"
+          ],
+          "supported": false
+        },
+        {
+          "factor": "condition",
+          "low_rub": -450000,
+          "value_rub": -400000,
+          "high_rub": -350000,
+          "evidence_ids": [
+            "DEMO"
+          ],
+          "supported": false
+        }
+      ],
+      "rationale": "Вымышленный аналог для проверки вычислений и макета. Не получен с площадки."
+    },
+    {
+      "id": "B",
+      "source": "avito",
+      "url": "https://example.invalid/B",
+      "price_ask_rub": 9300000,
+      "low_rub": 9500000,
+      "adjusted_rub": 9600000,
+      "high_rub": 9700000,
+      "gross_adjustment_ratio": 0.03225806451612903,
+      "adjustments": [
+        {
+          "factor": "area_m2",
+          "low_rub": 50000,
+          "value_rub": 100000,
+          "high_rub": 150000,
+          "evidence_ids": [
+            "DEMO"
+          ],
+          "supported": false
+        },
+        {
+          "factor": "land_sotka",
+          "low_rub": 150000,
+          "value_rub": 200000,
+          "high_rub": 250000,
+          "evidence_ids": [
+            "DEMO"
+          ],
+          "supported": false
+        }
+      ],
+      "rationale": "Вымышленный аналог для проверки вычислений и макета. Не получен с площадки."
+    },
+    {
+      "id": "C",
+      "source": "cian",
+      "url": "https://example.invalid/C",
+      "price_ask_rub": 10200000,
+      "low_rub": 9600000,
+      "adjusted_rub": 9700000,
+      "high_rub": 9800000,
+      "gross_adjustment_ratio": 0.06862745098039216,
+      "adjustments": [
+        {
+          "factor": "condition",
+          "low_rub": -650000,
+          "value_rub": -600000,
+          "high_rub": -550000,
+          "evidence_ids": [
+            "DEMO"
+          ],
+          "supported": false
+        },
+        {
+          "factor": "land_sotka",
+          "low_rub": 50000,
+          "value_rub": 100000,
+          "high_rub": 150000,
+          "evidence_ids": [
+            "DEMO"
+          ],
+          "supported": false
+        }
+      ],
+      "rationale": "Вымышленный аналог для проверки вычислений и макета. Не получен с площадки."
+    },
+    {
+      "id": "D",
+      "source": "avito",
+      "url": "https://example.invalid/D",
+      "price_ask_rub": 9700000,
+      "low_rub": 9700000,
+      "adjusted_rub": 9700000,
+      "high_rub": 9700000,
+      "gross_adjustment_ratio": 0.0,
+      "adjustments": [],
+      "rationale": "Вымышленный аналог для проверки вычислений и макета. Не получен с площадки."
+    },
+    {
+      "id": "E",
+      "source": "cian",
+      "url": "https://example.invalid/E",
+      "price_ask_rub": 9600000,
+      "low_rub": 9600000,
+      "adjusted_rub": 9600000,
+      "high_rub": 9600000,
+      "gross_adjustment_ratio": 0.0,
+      "adjustments": [],
+      "rationale": "Вымышленный аналог для проверки вычислений и макета. Не получен с площадки."
+    }
+  ],
+  "excluded": [],
+  "leave_one_out": [
+    {
+      "excluded_id": "A",
+      "center_rub": 9650000,
+      "delta_rub": 50000
+    },
+    {
+      "excluded_id": "B",
+      "center_rub": 9650000,
+      "delta_rub": 50000
+    },
+    {
+      "excluded_id": "C",
+      "center_rub": 9600000,
+      "delta_rub": 0
+    },
+    {
+      "excluded_id": "D",
+      "center_rub": 9600000,
+      "delta_rub": 0
+    },
+    {
+      "excluded_id": "E",
+      "center_rub": 9650000,
+      "delta_rub": 50000
+    }
+  ],
+  "sale_scenarios": [
+    {
+      "label": "Без снижения",
+      "discount": 0.0,
+      "basis": "scenario",
+      "center_rub": 9600000,
+      "low_rub": 9350000,
+      "high_rub": 9800000
+    },
+    {
+      "label": "Иллюстрация торга 3%",
+      "discount": 0.03,
+      "basis": "scenario",
+      "center_rub": 9312000,
+      "low_rub": 9069500,
+      "high_rub": 9506000
+    },
+    {
+      "label": "Иллюстрация торга 5%",
+      "discount": 0.05,
+      "basis": "scenario",
+      "center_rub": 9120000,
+      "low_rub": 8882500,
+      "high_rub": 9310000
+    }
+  ],
+  "recommendation": {
+    "asking_price_rub": 9700000,
+    "rationale": "Условная цена размещения для демонстрации. Для настоящего дома не применима.",
+    "comparable_ids": [
+      "D",
+      "E"
+    ],
+    "review_triggers": [
+      "Изменились предложения ближайших конкурентов.",
+      "Получены реальные предложения покупателей или новые сведения о доме."
+    ]
+  },
+  "warnings": [
+    "A: сценарная поправка area_m2",
+    "A: сценарная поправка land_sotka",
+    "A: сценарная поправка condition",
+    "B: сценарная поправка area_m2",
+    "B: сценарная поправка land_sotka",
+    "C: сценарная поправка condition",
+    "C: сценарная поправка land_sotka",
+    "Фактический торг не подтверждён: цены сделок представлены только как сценарии"
+  ],
+  "collection": {
+    "sources": {
+      "avito": {
+        "status": "complete",
+        "observed_at": "2026-11-06T12:00:00+03:00",
+        "cards_read": 2,
+        "query_urls": [
+          "https://example.invalid/search"
+        ],
+        "scope": "Демонстрация; живой поиск не выполнялся"
+      },
+      "cian": {
+        "status": "complete",
+        "observed_at": "2026-11-06T12:00:00+03:00",
+        "cards_read": 3,
+        "query_urls": [
+          "https://example.invalid/search"
+        ],
+        "scope": "Демонстрация; живой поиск не выполнялся"
+      }
+    }
+  }
+}

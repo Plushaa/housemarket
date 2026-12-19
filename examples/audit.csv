@@ -1,0 +1,6 @@
+﻿id,source,price_ask_rub,low_rub,adjusted_rub,high_rub,gross_adjustment_ratio,url
+A,cian,10000000,9350000,9500000,9650000,0.09,https://example.invalid/A
+B,avito,9300000,9500000,9600000,9700000,0.03225806451612903,https://example.invalid/B
+C,cian,10200000,9600000,9700000,9800000,0.06862745098039216,https://example.invalid/C
+D,avito,9700000,9700000,9700000,9700000,0.0,https://example.invalid/D
+E,cian,9600000,9600000,9600000,9600000,0.0,https://example.invalid/E
