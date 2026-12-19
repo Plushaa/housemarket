@@ -4,6 +4,8 @@
 
 [Демонстрационный PDF](examples/report.pdf) · [Протокол отбора CSV](examples/audit.csv) · [Результат JSON](examples/result.json) · [Описание навыка](skills/ru-house-market/SKILL.md)
 
+[![Сборка демо](https://github.com/Plushaa/housemarket/actions/workflows/demo-check.yml/badge.svg)](https://github.com/Plushaa/housemarket/actions/workflows/demo-check.yml)
+
 <img src="examples/report-preview.png" alt="Первая страница демонстрационного отчёта HouseMarket" width="650">
 
 ## Как работает расчёт
@@ -33,3 +35,5 @@ python3 skills/ru-house-market/scripts/run.py demo --out demo-output
 | [`demo.py`](skills/ru-house-market/scripts/demo.py) | Воспроизводимая синтетическая выборка |
 
 Публичная версия рассчитана на подготовленные данные и работает локально.
+
+Авторские права на исходные материалы принадлежат Илье Москвину. Шрифты распространяются по [SIL Open Font License](skills/ru-house-market/assets/fonts/OFL.txt).
